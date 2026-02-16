@@ -1,0 +1,12 @@
+package accessModifiers;
+
+
+public class C_02_Default {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	
+
+	}
+
+}
